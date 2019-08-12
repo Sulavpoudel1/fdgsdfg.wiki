@@ -36,9 +36,10 @@ There are is two ways to do this:
 > git push backup-rah-paintracker --all
 
 ### References 
-Creating a github repo manually
+1.Creating a github repo manually
 https://www.opentechguides.com/how-to/article/git/177/git-sync-repos.html
 
+1.Creating from Shell script
 https://gist.github.com/derick-montague/534572db76b30d9d9fd97c10b7aaf61d
 
 
